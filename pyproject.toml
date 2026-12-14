@@ -9,32 +9,30 @@ description = "Voice dubbing tool using ElevenLabs API for speech-to-speech conv
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.12"
-authors = [
-    { name = "Adam Twardoch", email = "adam+github@twardoch.com" },
-]
+authors = [{ name = "Adam Twardoch", email = "adam+github@twardoch.com" }]
 classifiers = [
-    "Development Status :: 4 - Beta",
-    "Intended Audience :: Developers",
-    "Intended Audience :: End Users/Desktop",
-    "License :: OSI Approved :: MIT License",
-    "Operating System :: OS Independent",
-    "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.12",
-    "Programming Language :: Python :: 3.13",
-    "Topic :: Multimedia :: Sound/Audio :: Speech",
-    "Topic :: Multimedia :: Video :: Conversion",
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: End Users/Desktop",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Multimedia :: Sound/Audio :: Speech",
+  "Topic :: Multimedia :: Video :: Conversion",
 ]
 dependencies = [
-    "elevenlabs>=2.8.1",
-    "python-dotenv>=1.0.0",
-    "rich>=14.1.0",
-    "numpy>=2.3.2",
-    "fire>=0.7.0",
-    "pedalboard>=0.9.0",
-    "toml>=0.10.2",
-    "loguru>=0.7.0",
-    "python-slugify[unidecode]>=8.0.4",
-    "pathvalidate>=3.3.1",
+  "elevenlabs>=2.8.1",
+  "python-dotenv>=1.0.0",
+  "rich>=14.1.0",
+  "numpy>=2.3.2",
+  "fire>=0.7.0",
+  "pedalboard>=0.9.0",
+  "toml>=0.10.2",
+  "loguru>=0.7.0",
+  "python-slugify[unidecode]>=8.0.4",
+  "pathvalidate>=3.3.1",
 ]
 
 [project.urls]
@@ -53,22 +51,18 @@ source = "vcs"
 version-file = "src/eledubby/_version.py"
 
 [tool.hatch.build.targets.sdist]
-include = [
-    "/src",
-    "/README.md",
-    "/LICENSE",
-]
+include = ["/src", "/README.md", "/LICENSE"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/eledubby"]
 
 [dependency-groups]
 dev = [
-    "ruff>=0.1.0",
-    "mypy>=1.0.0",
-    "pytest>=8.4.1",
-    "pytest-cov>=4.0.0",
-    "types-toml",
+  "ruff>=0.1.0",
+  "mypy>=1.0.0",
+  "pytest>=8.4.1",
+  "pytest-cov>=4.0.0",
+  "types-toml",
 ]
 
 [tool.ruff]
@@ -78,20 +72,20 @@ extend-include = ["*.pyi"]
 
 [tool.ruff.lint]
 select = [
-    "E",      # pycodestyle errors
-    "W",      # pycodestyle warnings
-    "F",      # pyflakes
-    "I",      # isort
-    "B",      # flake8-bugbear
-    "C4",     # flake8-comprehensions
-    "UP",     # pyupgrade
-    "ARG",    # flake8-unused-arguments
-    "SIM",    # flake8-simplify
+  "E",   # pycodestyle errors
+  "W",   # pycodestyle warnings
+  "F",   # pyflakes
+  "I",   # isort
+  "B",   # flake8-bugbear
+  "C4",  # flake8-comprehensions
+  "UP",  # pyupgrade
+  "ARG", # flake8-unused-arguments
+  "SIM", # flake8-simplify
 ]
 ignore = [
-    "E501",   # line too long
-    "B008",   # do not perform function calls in argument defaults
-    "W191",   # indentation contains tabs
+  "E501", # line too long
+  "B008", # do not perform function calls in argument defaults
+  "W191", # indentation contains tabs
 ]
 
 [tool.ruff.lint.per-file-ignores]
@@ -116,11 +110,5 @@ warn_unreachable = true
 strict_equality = true
 
 [[tool.mypy.overrides]]
-module = [
-    "elevenlabs.*",
-    "numpy.*",
-    "pedalboard.*",
-    "fire.*",
-    "toml.*",
-]
+module = ["elevenlabs.*", "numpy.*", "pedalboard.*", "fire.*", "toml.*"]
 ignore_missing_imports = true

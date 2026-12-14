@@ -44,10 +44,10 @@ eledubby dub input.mp4 output.mp4 --parallel 3
 ## How it works
 
 1. **Extract** — `ffmpeg` strips the audio to 16 kHz mono WAV.
-2. **Segment** — the audio is scanned for quiet moments. Each candidate split point is scored on how silent it is and how close it sits to an ideal boundary, so every segment lands between `seg_min` (10 s) and `seg_max` (20 s) and fits the API's input limit.
-3. **Convert** — each segment goes to ElevenLabs speech-to-speech with your voice ID; parallel workers cut wall-clock time.
-4. **Sync** — the converted segment rarely matches the original length, so eledubby pads the tail with silence or trims it to match exactly. No frame drift accumulates.
-5. **Remux** — segments are concatenated and `ffmpeg` swaps the audio back into the container without re-encoding the video.
+1. **Segment** — the audio is scanned for quiet moments. Each candidate split point is scored on how silent it is and how close it sits to an ideal boundary, so every segment lands between `seg_min` (10 s) and `seg_max` (20 s) and fits the API's input limit.
+1. **Convert** — each segment goes to ElevenLabs speech-to-speech with your voice ID; parallel workers cut wall-clock time.
+1. **Sync** — the converted segment rarely matches the original length, so eledubby pads the tail with silence or trims it to match exactly. No frame drift accumulates.
+1. **Remux** — segments are concatenated and `ffmpeg` swaps the audio back into the container without re-encoding the video.
 
 ## Cost
 

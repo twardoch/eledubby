@@ -1,6 +1,6 @@
 # PLAN.md - Eledubby Voice Dubbing Tool
 
-When you output files e.g. with the 'cast' tool, make default paths like f"{voice_id}-{voice_slug}.mp3" where voice_slug is the voice_name processed through: 
+When you output files e.g. with the 'cast' tool, make default paths like f"{voice_id}-{voice_slug}.mp3" where voice_slug is the voice_name processed through:
 
 ```
 # python-slugify[unidecode] pathvalidate

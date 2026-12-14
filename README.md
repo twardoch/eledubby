@@ -11,9 +11,9 @@ ElevenLabs produces excellent synthetic voices. But when you send it a 3-minute 
 `eledubby` solves both problems:
 
 1. **Splits** the audio at silent moments, keeping each segment within the API's size limits.
-2. **Converts** segments in parallel via ElevenLabs speech-to-speech.
-3. **Pads or trims** each converted segment to match the exact duration of the original.
-4. **Reassembles** the segments and muxes the result back into the video container.
+1. **Converts** segments in parallel via ElevenLabs speech-to-speech.
+1. **Pads or trims** each converted segment to match the exact duration of the original.
+1. **Reassembles** the segments and muxes the result back into the video container.
 
 ## Install
 

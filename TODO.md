@@ -93,7 +93,7 @@
 
 - [ ] Write detailed API documentation
 - [ ] Create video tutorials
-- [x] Add more example configurations (examples/*.toml)
+- [x] Add more example configurations (examples/\*.toml)
 - [x] Write troubleshooting guide (README section 14)
 - [ ] Create plugin development guide
 - [ ] Add best practices documentation
